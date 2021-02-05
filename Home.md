@@ -2,7 +2,7 @@
 # ID: 100174372
 [Watch this video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 ## Course: BSc Cyber Security
-A paragraph of your interests in computing and why you enrolled in your course
+I decided to choose the BSc Computing course as I have a keen interest surrounding the inner workings of computer systems. This includes the code behind software as well as the processes taking place within the different hardware components.
 ## CO453 Lesson: Friday 9:00 am Andrew Stephenson
 ## Course Work Assessment Part A
 1. [App01: Distance Converter]()   

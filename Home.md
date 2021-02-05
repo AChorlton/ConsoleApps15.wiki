@@ -1,4 +1,4 @@
-# Wiki Home Page: Student Name 
+# Wiki Home Page: Alex Chorlton
 # ID: 100174372
 [Watch this video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 ## Course: BSc Cyber Security

@@ -7,20 +7,20 @@ This application will be a console version where the user plays against the comp
 ## Features
 The application should:
 1. Display a suitable application heading
-2. Allow the player to enter their name and how many rounds make up one game
-3. Let the player select between Rock, Paper and Scissors
-4. Randomly select between Rock, Paper and Scissors
+2. Allow the player to enter their name and how many rounds makeup one game
+3. Let the player select between Rock, Paper, and Scissors
+4. Randomly select between Rock, Paper, and Scissors
 5. Update the game score at the end of each round.
 6. Display who the winner is at the end of a game.
 7. Ask the player at the end of a game if they want to play again.
 8. Restart the game if required.
 ## Design
 ### UML: Use Case Diagram (28 Marks)
-*to be inserted by the student*
+[Case Diagram](https://github.com/AChorlton/ConsoleApps15/blob/master/ConsoleAppProject/Images/Use%20Case%2001.JPG)
 ### UML: Class Diagram (28 Marks)
-*to be inserted by the student*
+[Class Diagram](https://github.com/AChorlton/ConsoleApps15/blob/master/ConsoleAppProject/Images/GameClassDiagram.JPG)
 ## Testing
-### Example Screen Shots of each feature
+### Example ScreenShots of each feature
 ### Black Box Testing
 *to be inserted by the student*
 ## Evaluation (10 Marks)

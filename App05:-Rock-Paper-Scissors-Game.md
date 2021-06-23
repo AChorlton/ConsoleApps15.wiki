@@ -18,7 +18,7 @@ The application should:
 ### UML: Use Case Diagram (28 Marks)
 ![Case Diagram](https://github.com/AChorlton/ConsoleApps15/blob/master/ConsoleAppProject/Images/Use%20Case%2001.JPG)
 ### UML: Class Diagram (28 Marks)
-![Class Diagram](https://github.com/AChorlton/ConsoleApps15/blob/master/ConsoleAppProject/Images/GameClassDiagram.JPG)
+![Game Class Diagram](https://github.com/AChorlton/ConsoleApps15/blob/master/ConsoleAppProject/Images/GameClassDiagram.JPG)
 ## Testing
 ### Example ScreenShots of each feature
 ### Black Box Testing
